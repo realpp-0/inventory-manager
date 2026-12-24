@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "user_id": 1,
+      "username": "admin",
+      "password_hash": "200000$e4ff2372136db2cdba5cdc7d741d016c$061e877d6546405bda3d969888f11d4c0c4eb1b297acfa71deb6ba10b29bfb5c"
+    }
+  ],
+  "products": [
+    {
+      "product_id": 1,
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 24.99,
+      "quantity": 32,
+      "supplier": "Northstar Supply",
+      "min_stock": 8
+    },
+    {
+      "product_id": 2,
+      "name": "Notebook Set",
+      "category": "Stationery",
+      "price": 6.5,
+      "quantity": 45,
+      "supplier": "Paper Trail Co.",
+      "min_stock": 10
+    },
+    {
+      "product_id": 3,
+      "name": "Desk Lamp",
+      "category": "Home",
+      "price": 39.95,
+      "quantity": 12,
+      "supplier": "Bright Living",
+      "min_stock": 4
+    }
+  ],
+  "sales": [],
+  "sale_details": []
+}
